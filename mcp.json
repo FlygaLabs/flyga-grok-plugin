@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flyga": {
+      "type": "http",
+      "url": "https://api.flyga.app/mcp",
+      "placement": "server"
+    }
+  }
+}

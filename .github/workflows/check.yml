@@ -1,0 +1,24 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Validate plugin package
+        env:
+          DENYLIST: ${{ secrets.LEAK_DENYLIST }}
+          # Pull requests from forks do not receive repository secrets, so the
+          # denylist check is skipped with a warning for those runs only.
+          DENYLIST_OPTIONAL: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+        run: python3 .github/scripts/validate.py

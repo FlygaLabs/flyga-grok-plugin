@@ -1,0 +1,31 @@
+{
+  "name": "flyga",
+  "displayName": "Flyga",
+  "version": "1.0.0",
+  "description": "Check points balances, live transfer bonuses, and unused card credits, then log transfers or trips you already made.",
+  "author": {
+    "name": "Flyga Labs Inc."
+  },
+  "homepage": "https://flyga.app",
+  "repository": "https://github.com/FlygaLabs/flyga-grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "travel",
+    "points",
+    "miles",
+    "loyalty",
+    "credit cards",
+    "award travel"
+  ],
+  "category": "travel",
+  "tags": [
+    "travel",
+    "points",
+    "miles",
+    "loyalty",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
